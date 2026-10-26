@@ -1,0 +1,24 @@
+{
+  "case_id": "public-calibration-example",
+  "width": 3,
+  "height": 2,
+  "batch_count": 3,
+  "floor": 0,
+  "ceiling": 30,
+  "initial": [6, 8, 10, 9, 5, 7],
+  "revisions": [
+    {"ops": [
+      {"action":"add","scan":{"id":"alpha","batch":0,"reference_batch":-1,"anchor":{"mode":"live"},"rect":[0,0,2,2],"raw":[15,12,17,9],"dark":2,"gain":1,"halo":1,"divisor":5,"gate":{"rect":[0,0,2,1],"low":0,"high":100}}},
+      {"action":"add","scan":{"id":"beta","batch":1,"reference_batch":0,"anchor":{"mode":"live"},"rect":[1,0,2,2],"raw":[8,11,4,7],"dark":1,"gain":1,"halo":1,"divisor":4,"gate":{"rect":[0,0,3,2],"low":0,"high":200}}}
+    ]},
+    {"ops": [
+      {"action":"set","scan_id":"alpha","enabled":false},
+      {"action":"add","scan":{"id":"gamma","batch":1,"reference_batch":0,"anchor":{"mode":"frozen","pin_revision":0},"rect":[0,0,2,1],"raw":[5,6],"dark":0,"gain":2,"halo":0,"divisor":3,"gate":{"rect":[0,0,2,1],"low":0,"high":100}}}
+    ]}
+  ],
+  "queries": [
+    {"id":"original","kind":"snapshot","revision":0,"through_batch":2,"suppress":[]},
+    {"id":"revised","kind":"snapshot","revision":1,"through_batch":2,"suppress":[]},
+    {"id":"pair","kind":"interaction","revision":1,"through_batch":2,"first":"alpha","second":"gamma"}
+  ]
+}

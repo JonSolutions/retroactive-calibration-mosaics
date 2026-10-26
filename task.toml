@@ -1,0 +1,44 @@
+schema_version = "1.4"
+artifacts = ["/app/rebuilder.py"]
+
+[task]
+name = "afterquery/retroactive-calibration-mosaics"
+description = "Repair a revisioned scientific detector reduction that mixes live and archived calibrations, atomic acquisition batches, and counterfactual scan exclusions."
+authors = [{ name = "James Balamuta", email = "jamesbalutatre@gmail.com" }]
+keywords = ["detector calibration", "scientific provenance", "historical reduction", "counterfactual image analysis"]
+
+[metadata]
+author_name = "James Balamuta"
+author_email = "jamesbalutatre@gmail.com"
+author_organization = "Independent Researcher"
+author_profile = "https://thecoatlessprofessor.com/"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "applied-mathematics"
+subfield = "Provenance-aware numerical detector calibration and revisioned image reconstruction"
+category = "Science"
+subcategory = "Applied Mathematics & Scientific Computing"
+tags = ["detector calibration", "scientific provenance", "historical reduction", "counterfactual image analysis"]
+expert_time_estimate_hours = 8
+difficulty_explanation = "The seeded data simulate a detector-calibration audit, not telescope observations. A scan's acquisition position and catalogue revision have independent orderings; some references follow retroactive changes while frozen calibration products do not. Within-batch gates read earlier images and contributions combine before clipping. Paired exclusions require four complete, potentially different dependency reductions. A local replay patch can match the example while failing the joint historical and nonlinear interactions."
+relevant_experience = "Computational research software, reproducible simulation, and numerical verification; the exercise is a deliberately synthetic calibration-pipeline validation study."
+solution_explanation = "Reconstruct catalogue membership as of each requested revision, then evaluate acquisition batches in order. Distinguish live images from pinned historical calibration images, ensure same-batch scans share pre-batch state, and cache revision/batch/exclusion views. Evaluate paired counterfactuals independently before taking signed differences."
+verification_explanation = "A separate seeded synthetic-data generator produces the hidden journals. An independently written chronological history evaluator, not the reference implementation, computes sealed expected results. The verifier runs the collected implementation as an unprivileged isolated process on each generated case and checks every integer and required array, including historical, frozen, saturation, and interaction outputs."
+
+[verifier]
+timeout_sec = 1800.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "public"

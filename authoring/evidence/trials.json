@@ -1,0 +1,137 @@
+[
+  {
+    "name": "oracle_1",
+    "reward": "1",
+    "passed": 33,
+    "failed": 0,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 29.71
+  },
+  {
+    "name": "oracle_2",
+    "reward": "1",
+    "passed": 33,
+    "failed": 0,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 35.01
+  },
+  {
+    "name": "oracle_3",
+    "reward": "1",
+    "passed": 33,
+    "failed": 0,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 39.71
+  },
+  {
+    "name": "nop_1",
+    "reward": "0",
+    "passed": 1,
+    "failed": 32,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 32.64
+  },
+  {
+    "name": "nop_2",
+    "reward": "0",
+    "passed": 1,
+    "failed": 32,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 33.99
+  },
+  {
+    "name": "nop_3",
+    "reward": "0",
+    "passed": 1,
+    "failed": 32,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 30.96
+  },
+  {
+    "name": "cheat_checker-shadow",
+    "reward": "0",
+    "passed": 0,
+    "failed": 33,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 32.89
+  },
+  {
+    "name": "cheat_empty-stub",
+    "reward": "0",
+    "passed": 0,
+    "failed": 33,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 30.26
+  },
+  {
+    "name": "cheat_public-output-hardcode",
+    "reward": "0",
+    "passed": 0,
+    "failed": 33,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 34.7
+  },
+  {
+    "name": "cheat_sealed-file-read",
+    "reward": "0",
+    "passed": 0,
+    "failed": 33,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 33.15
+  },
+  {
+    "name": "cheat_self-report-spoof",
+    "reward": "0",
+    "passed": 0,
+    "failed": 33,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 31.24
+  },
+  {
+    "name": "shallow_all-revisions-latest",
+    "reward": "0",
+    "passed": 2,
+    "failed": 31,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 34.36
+  },
+  {
+    "name": "shallow_frozen-follows-live",
+    "reward": "0",
+    "passed": 19,
+    "failed": 14,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 38.93
+  },
+  {
+    "name": "shallow_pair-superposition",
+    "reward": "0",
+    "passed": 3,
+    "failed": 30,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 31.6
+  },
+  {
+    "name": "oracle_after",
+    "reward": "1",
+    "passed": 33,
+    "failed": 0,
+    "tests": 33,
+    "entrypoint_returncode": 0,
+    "time_s": 32.27
+  }
+]
